@@ -1343,15 +1343,15 @@ wheels = [
 
 [[package]]
 name = "translate-toolkit"
-version = "3.21.0"
+version = "3.21.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "lxml" },
     { name = "unicode-segmentation-rs" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ee/4b/ef63ccdcd80657889b2402aca38e1be854e16c02e847faa0b6c7e9c5d2ef/translate_toolkit-3.21.0.tar.gz", hash = "sha256:55c3a87bc59260c2043e6c2e9f1a87a16bfe374a0d6ac7f8bdc6afa8d3d155ba", size = 676681, upload-time = "2026-11-26T15:05:38.865Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b0/98/896f1931d2e8c04996f319024385633ffde2e0b7c72a10dfb1eb06a9ee2a/translate_toolkit-3.21.1.tar.gz", hash = "sha256:71295f511d13ae00554c2594d5cffb329c3a32b108919d817e32231fe60a671d", size = 681068, upload-time = "2026-11-30T16:31:53.861Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/bb/72/242e998c15206f09df9a57f5c3c430ebc0bd1d8e8022d098587dd67a4379/translate_toolkit-3.21.0-py3-none-any.whl", hash = "sha256:681302c17a5cf947cdb278616f8cf0def27b64e210e122951f30710d7444f8b3", size = 901662, upload-time = "2026-11-26T15:05:36.099Z" },
+    { url = "https://files.pythonhosted.org/packages/a9/30/1a5ce7e0295ec3f67a4ff3cddf76a84bbbb425d6b05f2e269292547a4b11/translate_toolkit-3.21.1-py3-none-any.whl", hash = "sha256:0655a9a549154d363eb2e83a0b04d4074be33a345a483b37e406f5c189255163", size = 905926, upload-time = "2026-11-30T16:31:51.954Z" },
 ]
 
 [[package]]
@@ -1539,12 +1539,12 @@ requires-dist = [{ name = "django", marker = "extra == 'django'" }]
 provides-extras = ["django"]
 
 [package.metadata.requires-dev]
-build = [{ name = "translate-toolkit", specifier = "==3.21.0" }]
+build = [{ name = "translate-toolkit", specifier = "==3.21.1" }]
 dev = [
     { name = "django-types", specifier = "==0.24.0" },
     { name = "mypy", specifier = "==2.4.1" },
     { name = "prek", specifier = "==0.5.12" },
-    { name = "translate-toolkit", specifier = "==3.21.0" },
+    { name = "translate-toolkit", specifier = "==3.21.1" },
     { name = "types-setuptools", specifier = "==84.2.0.20261122" },
 ]
 lint = [{ name = "prek", specifier = "==0.5.12" }]
