@@ -6,13 +6,15 @@
 # Nahil4 <nahil82466@gmail.com>, 2025.
 # AP <kubanto@users.noreply.hosted.weblate.org>, 2025.
 # Alexis Launay <yorunohikage@gmail.com>, 2025, 2026.
+# Alexis Launay <yorunohikage@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Weblate 4.3\n"
 "Report-Msgid-Bugs-To: https://github.com/WeblateOrg/language-data/issues/\n"
 "POT-Creation-Date: 2026-09-30 14:34+0200\n"
-"PO-Revision-Date: 2026-07-22 20:01+0000\n"
-"Last-Translator: Alexis Launay <yorunohikage@gmail.com>\n"
+"PO-Revision-Date: 2026-12-30 14:34+0000\n"
+"Last-Translator: Alexis Launay "
+"<yorunohikage@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Breton <https://hosted.weblate.org/projects/weblate/languages/"
 "br/>\n"
 "Language: br\n"
@@ -24,7 +26,7 @@ msgstr ""
 "&& n % 100 != 92) ? 1 : ((((n % 10 == 3 || n % 10 == 4) || n % 10 == 9) && "
 "(n % 100 < 10 || n % 100 > 19) && (n % 100 < 70 || n % 100 > 79) && (n % 100 "
 "< 90 || n % 100 > 99)) ? 2 : ((n != 0 && n % 1000000 == 0) ? 3 : 4)));\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. Translators: Language name for ISO code "aa". The parenthesis clarifies
 #. variant of the language. It could contain a region, age (Old, Middle, ...)
@@ -773,26 +775,20 @@ msgstr "Cheyenneg"
 #. Translators: Language name for ISO code "ckb". The parenthesis clarifies
 #. variant of the language. It could contain a region, age (Old, Middle, ...)
 #. or other variant.
-#, fuzzy
-#| msgid "Kurdish (Southern)"
 msgid "Kurdish (Sorani)"
-msgstr "Kurdeg (ar su)"
+msgstr "Kurdeg (Soranieg)"
 
 #. Translators: Language name for ISO code "ckb_IQ". The parenthesis clarifies
 #. variant of the language. It could contain a region, age (Old, Middle, ...)
 #. or other variant.
-#, fuzzy
-#| msgid "Kurdish (Central, Iraq)"
 msgid "Kurdish (Sorani, Iraq)"
-msgstr "Kurdeg (kreiz Iraq)"
+msgstr "Kurdeg (Soranieg, Irak)"
 
 #. Translators: Language name for ISO code "ckb_IR". The parenthesis clarifies
 #. variant of the language. It could contain a region, age (Old, Middle, ...)
 #. or other variant.
-#, fuzzy
-#| msgid "Kurdish (Central, Iran)"
 msgid "Kurdish (Sorani, Iran)"
-msgstr "Kurdeg (kreiz Iran)"
+msgstr "Kurdeg (Soranieg, Iran)"
 
 #. Translators: Language name for ISO code "cnr". The parenthesis clarifies
 #. variant of the language. It could contain a region, age (Old, Middle, ...)
@@ -1853,10 +1849,8 @@ msgstr "Hindi (skritur latin)"
 #. Translators: Language name for ISO code "hif". The parenthesis clarifies
 #. variant of the language. It could contain a region, age (Old, Middle, ...)
 #. or other variant.
-#, fuzzy
-#| msgid "Hindi (Latin)"
 msgid "Hindi (Fiji)"
-msgstr "hindieg (latin)"
+msgstr "Hindeg (Fidji)"
 
 #. Translators: Language name for ISO code "hil". The parenthesis clarifies
 #. variant of the language. It could contain a region, age (Old, Middle, ...)
@@ -2313,10 +2307,8 @@ msgstr "Kimbundu"
 #. Translators: Language name for ISO code "kmr". The parenthesis clarifies
 #. variant of the language. It could contain a region, age (Old, Middle, ...)
 #. or other variant.
-#, fuzzy
-#| msgid "Kurdish (Southern)"
 msgid "Kurdish (Kurmanji)"
-msgstr "Kurdeg (ar su)"
+msgstr "Kurdeg (Kurmandjeg)"
 
 #. Translators: Language name for ISO code "kmr_Latn". The parenthesis clarifies
 #. variant of the language. It could contain a region, age (Old, Middle, ...)
@@ -2519,8 +2511,6 @@ msgstr "Ligureg"
 #. Translators: Language name for ISO code "lir". The parenthesis clarifies
 #. variant of the language. It could contain a region, age (Old, Middle, ...)
 #. or other variant.
-#, fuzzy
-#| msgid "English (Pirate)"
 msgid "English (Liberian)"
 msgstr "Saozneg (liberiek)"
 
@@ -4180,7 +4170,7 @@ msgstr "Svedeg"
 #. variant of the language. It could contain a region, age (Old, Middle, ...)
 #. or other variant.
 msgid "Swedish (Finland)"
-msgstr ""
+msgstr "Svedeg (Finland)"
 
 #. Translators: Language name for ISO code "sw". The parenthesis clarifies
 #. variant of the language. It could contain a region, age (Old, Middle, ...)
